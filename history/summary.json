@@ -4,17 +4,17 @@
     "url": "https://neko.games",
     "icon": "https://neko.games/wp-content/uploads/2023/01/neko.png",
     "slug": "neko",
-    "status": "up",
+    "status": "down",
     "uptime": "99.77%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.93%",
     "uptimeYear": "99.87%",
-    "time": 594,
-    "timeDay": 1327,
-    "timeWeek": 1219,
-    "timeMonth": 937,
-    "timeYear": 590,
+    "time": 593,
+    "timeDay": 704,
+    "timeWeek": 1076,
+    "timeMonth": 912,
+    "timeYear": 588,
     "dailyMinutesDown": {
       "2025-12-19": 40,
       "2025-12-29": 43,
@@ -28,7 +28,8 @@
       "2026-06-29": 106,
       "2026-07-25": 132,
       "2026-08-18": 19,
-      "2026-11-24": 29
+      "2026-11-24": 29,
+      "2026-12-11": 0
     }
   }
 ]
