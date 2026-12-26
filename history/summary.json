@@ -6,15 +6,15 @@
     "slug": "neko",
     "status": "up",
     "uptime": "99.77%",
-    "uptimeDay": "99.54%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.88%",
-    "time": 654,
-    "timeDay": 1050,
-    "timeWeek": 1213,
-    "timeMonth": 1691,
-    "timeYear": 670,
+    "time": 674,
+    "timeDay": 4584,
+    "timeWeek": 2213,
+    "timeMonth": 1986,
+    "timeYear": 698,
     "dailyMinutesDown": {
       "2025-12-29": 43,
       "2026-01-02": 40,
@@ -27,8 +27,7 @@
       "2026-06-29": 106,
       "2026-07-25": 132,
       "2026-08-18": 19,
-      "2026-11-24": 29,
-      "2026-12-25": 7
+      "2026-11-24": 29
     }
   }
 ]
